@@ -4,5 +4,6 @@ client/dist-site/
 server/dist/
 .env
 *.log
+*.qoder.site
 
 data/
